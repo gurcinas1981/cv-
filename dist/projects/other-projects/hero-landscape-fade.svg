@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 625" preserveAspectRatio="none">
+  <defs>
+    <filter id="feather" filterUnits="userSpaceOnUse" x="-80" y="-80" width="1160" height="785">
+      <feGaussianBlur stdDeviation="9"/>
+    </filter>
+  </defs>
+  <path fill="white" opacity=".82" filter="url(#feather)" d="
+    M -40 626
+    C 45 627 90 620 116 622
+    C 140 620 155 611 178 612
+    C 197 613 195 636 217 624
+    C 230 618 218 600 216 590
+    C 252 587 266 576 299 578
+    C 322 576 326 567 331 554
+    C 339 544 345 551 351 563
+    C 363 573 377 588 398 587
+    C 429 581 468 581 492 579
+    C 522 573 515 546 515 515
+    C 514 489 531 491 548 500
+    C 560 507 568 500 580 494
+    C 614 478 633 471 644 464
+    C 681 456 728 452 780 436
+    C 816 426 841 412 867 402
+    C 894 392 922 387 943 374
+    C 969 358 984 359 1000 360
+    L 1040 360 V 665 H -40 Z"/>
+</svg>

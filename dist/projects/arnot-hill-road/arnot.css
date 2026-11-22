@@ -1,0 +1,106 @@
+.arnot-hero-subtitle {
+  margin: clamp(12px, 2vw, 22px) 0 0;
+  max-width: 38ch;
+  font-size: clamp(1rem, 2vw, 1.55rem);
+  line-height: 1.35;
+  font-weight: 600;
+}
+
+.arnot-involvement {
+  margin: 0 0 10px;
+  font-family: "Iowan Old Style", "Palatino Linotype", "Book Antiqua", Georgia, serif;
+  font-size: clamp(1.7rem, 3.3vw, 3rem);
+  font-weight: 400;
+  letter-spacing: -.04em;
+  scroll-margin-top: var(--anchor-offset, calc(var(--masthead-height) + 16px));
+}
+
+.arnot-project-row {
+  display: grid;
+  gap: clamp(18px, 3vw, 40px);
+  align-items: start;
+}
+.arnot-project-row + .arnot-project-row { margin-top: clamp(30px, 4vw, 52px); }
+.arnot-project-film { margin: 0; }
+.arnot-project-film video {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  background: var(--dark);
+}
+
+@media (min-width: 48rem) {
+  .arnot-project-row { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
+  .arnot-project-film { align-self: center; }
+}
+
+.arnot-plan { margin: 0; }
+.arnot-plan + .arnot-plan { margin-top: clamp(24px, 4vw, 48px); }
+.arnot-plan > a { display: block; cursor: zoom-in; }
+.arnot-plan img { display: block; width: 100%; height: auto; background: #fff; }
+
+.arnot-plans-heading {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 16px clamp(24px, 4vw, 56px);
+  margin-bottom: 24px;
+}
+
+.arnot-plans-heading h2 { margin: 0; }
+
+.arnot-drawing-tabs:not([hidden]) {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 6px;
+  flex: 1 1 35rem;
+}
+
+.arnot-drawing-tabs button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 44px;
+  padding: 8px 6px;
+  border: 1px solid transparent;
+  border-bottom-color: var(--rule);
+  background: transparent;
+  color: var(--ink);
+  font-size: .9375rem;
+  font-weight: 600;
+  text-align: left;
+  cursor: pointer;
+}
+
+.arnot-drawing-tabs button:hover { border-bottom-color: var(--ink); }
+
+.arnot-drawing-tabs button[aria-selected="true"] {
+  border-color: var(--ink);
+  background: var(--ink);
+  color: #fff;
+}
+
+.arnot-drawing-tabs button:focus-visible { outline-color: var(--ink); outline-offset: 2px; }
+
+.arnot-drawing-number {
+  display: grid;
+  flex: 0 0 1.5rem;
+  place-items: center;
+  height: 1.5rem;
+  border: 1px solid currentColor;
+  border-radius: 50%;
+  font-size: .875rem;
+}
+
+.arnot-plan[role="tabpanel"] { margin: 0; }
+
+@media (max-width: 30rem) {
+  .arnot-drawing-tabs button {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .arnot-drawing-number { flex: none; width: 1.5rem; }
+}

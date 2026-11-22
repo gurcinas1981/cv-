@@ -1,0 +1,19 @@
+.vicarage-location { margin: 14px 0 0; font-size: clamp(1rem, 2vw, 1.3rem); }
+.vicarage-summary, .vicarage-involvement {
+  display: grid;
+  grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr);
+  gap: clamp(24px, 5vw, 76px);
+}
+.vicarage-address { margin: 0 0 14px; line-height: 1.55; }
+.vicarage-facts { margin: 0; }
+.vicarage-facts div { padding: 14px 0; border-top: 1px solid var(--rule); }
+.vicarage-facts dt { margin-bottom: 4px; font-weight: 700; }
+.vicarage-facts dd { margin: 0; line-height: 1.55; }
+.vicarage-involvement figure { margin: 0; align-self: start; }
+.vicarage-involvement video { display: block; width: 100%; height: auto; background: var(--dark); }
+.vicarage-involvement figcaption { margin-top: 10px; line-height: 1.5; }
+#drawings h3 { margin: 24px 0 14px; font-size: 1.2rem; }
+#drawings .drawing-grid + h3 { margin-top: 38px; }
+@media (max-width: 46rem) {
+  .vicarage-summary, .vicarage-involvement { grid-template-columns: minmax(0, 1fr); }
+}
