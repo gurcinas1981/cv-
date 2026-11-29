@@ -10,3 +10,5 @@
 @media(max-width:850px){.hero-grid,.about-grid,.cv-grid{grid-template-columns:1fr}.hero-visual{max-width:650px}.hero-visual img{aspect-ratio:16/10}.hero-mark{left:-12px}.credential-grid{grid-template-columns:repeat(2,1fr)}.credential-grid div:nth-child(2){border:0}.project-grid{grid-template-columns:repeat(2,1fr)}.section-heading,.cv-head{align-items:start;flex-direction:column}}
 @media(max-width:560px){.wrap{width:calc(100% - 38px)}.masthead-inner{min-height:64px}.masthead nav{gap:17px}.masthead nav a{font-size:.82rem}.hero{padding:70px 0 54px}.hero h1{font-size:clamp(4rem,19vw,6.2rem)}.hero-visual img{aspect-ratio:4/3}.credential-grid{gap:15px}.credential-grid div{padding-right:8px}.credential-grid strong{font-size:.83rem}.credential-grid span{font-size:.7rem}.project-grid{grid-template-columns:1fr}.project-card img{aspect-ratio:16/9}.capability-grid{grid-template-columns:1fr}.contact-inner,.footer-inner{align-items:flex-start;flex-direction:column}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.project-card{transition:none}}
+
+/* Deployment refresh: personal T. Gurcinas portfolio homepage, 29 November 2026. */
