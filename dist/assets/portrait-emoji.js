@@ -98,7 +98,7 @@ if (portraitEmoji) {
       const segment = timeline[segmentIndex];
       if (portrait.dataset.stage !== segment.stage) {
         portrait.dataset.stage = segment.stage;
-        if (segment.stage === 'laugh') laugh(Infinity);
+        if (segment.stage === 'laugh') {\n          face.textContent = '😈';\n          laugh(Infinity);\n        }
       }
       segment.render?.(Math.min(elapsed / segment.duration, 1));
 
