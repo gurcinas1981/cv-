@@ -1,182 +1,318 @@
 <!DOCTYPE html>
 <html lang="en-GB">
 <head>
+  <style>
+    body{margin:0;visibility:hidden;animation:studio-content-fallback 0s 1.2s forwards}
+    @keyframes studio-content-fallback{to{visibility:visible}}
+    @media(max-width:66rem){body .masthead{display:flex!important;min-height:68px!important;padding-block:0!important}.masthead nav{display:none}.masthead-inner{padding-block:0!important}}
+  </style>
+  <noscript><style>@media(max-width:66rem){.masthead nav{display:block}.studio-menu-button{display:none!important}}</style></noscript>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#171a18">
-  <meta name="description" content="Tomas Gurcinas — Chartered Construction Manager and architectural designer working across land, development, planning, design, masterplanning and digital coordination.">
+  <meta name="theme-color" content="#171917">
+  <meta name="description" content="Land, development, planning, architecture, construction management and digital technology portfolio of Tomas Gurcinas.">
   <link rel="canonical" href="https://t.gurcinas.foxatlas.co.uk/">
-  <title>T. Gurcinas | CV &amp; Portfolio — Land, Development, Planning &amp; Design</title>
-  <meta property="og:title" content="T. Gurcinas | CV &amp; Portfolio">
-  <meta property="og:description" content="Land · Development · Planning · Design · Digital. Professional portfolio and curriculum vitae of Tomas Gurcinas, MCIOB.">
+  <title>Tomas Gurcinas | Land, Development, Planning &amp; Design</title>
+  <meta property="og:title" content="Tomas Gurcinas | Architecture, Planning &amp; Masterplanning">
+  <meta property="og:description" content="Architectural design, masterplanning and technical design portfolio of Tomas Gurcinas, featuring housing, regeneration, building conversions, CAD drawings and a CV.">
   <meta property="og:url" content="https://t.gurcinas.foxatlas.co.uk/">
   <meta property="og:image" content="https://t.gurcinas.foxatlas.co.uk/projects/stoneleigh-farm/hero-4k-poster-1280.webp">
+  <meta property="og:image:alt" content="Architectural visualisation of the Stoneleigh Farm courtyard development">
+  <meta property="og:image:width" content="1280">
+  <meta property="og:image:height" content="720">
   <meta property="og:type" content="website">
+  <meta property="og:locale" content="en_GB">
+  <meta property="og:site_name" content="Tomas Gurcinas Portfolio">
   <meta name="twitter:card" content="summary_large_image">
-  <link rel="stylesheet" href="./assets/home-refresh.css?v=20261130">
+  <meta name="twitter:title" content="Tomas Gurcinas | Architecture, Planning &amp; Masterplanning">
+  <meta name="twitter:description" content="Architectural design, masterplanning and technical design portfolio of Tomas Gurcinas, featuring housing, regeneration, building conversions, CAD drawings and a CV.">
+  <meta name="twitter:image" content="https://t.gurcinas.foxatlas.co.uk/projects/stoneleigh-farm/hero-4k-poster-1280.webp">
+  <meta name="twitter:image:alt" content="Architectural visualisation of the Stoneleigh Farm courtyard development">
+  <link rel="stylesheet" href="./assets/portfolio.css?v=footer-social">
+  <link rel="stylesheet" href="./assets/portfolio-navigation.css?v=prelaunch">
+  <link rel="preload" href="./assets/fonts/space-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="./assets/fonts/dm-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"ProfilePage","name":"T. Gurcinas | CV & Portfolio","url":"https://t.gurcinas.foxatlas.co.uk/","mainEntity":{"@type":"Person","name":"Tomas Gurcinas","jobTitle":"Chartered Construction Manager and Architectural Designer","url":"https://t.gurcinas.foxatlas.co.uk/","knowsAbout":["Land and development","Planning strategy","Architecture","Masterplanning","Construction management","BIM and digital coordination","AI-assisted research and analysis"]}}</script>
+  <link rel="stylesheet" href="./assets/studio.css?v=prelaunch-2">
+  <script defer src="./assets/portfolio-navigation.js"></script>
+  <script defer src="./assets/portfolio-viewers.js?v=prelaunch-2"></script>
+  <script defer src="./assets/hero-slideshow.js"></script>
+  <script defer src="./assets/portrait-emoji.js?v=portrait-loop-2"></script>
+  <script defer src="./assets/studio.js?v=prelaunch"></script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Person","@id":"https://t.gurcinas.foxatlas.co.uk/#tomas-gurcinas","name":"Tomas Gurcinas","url":"https://t.gurcinas.foxatlas.co.uk/","jobTitle":"Architectural Designer and Chartered Construction Manager","worksFor":{"@id":"https://t.gurcinas.foxatlas.co.uk/#emperus"},"sameAs":["https://www.linkedin.com/in/tomas-gurcinas-083a6666/","https://www.instagram.com/tomas_gurcinas/"]},{"@type":"Organization","@id":"https://t.gurcinas.foxatlas.co.uk/#emperus","name":"Emperus Limited","description":"Architectural design, planning and technical design practice led by Tomas Gurcinas.","knowsAbout":["Architectural design","Masterplanning","Planning coordination","Technical design"]},{"@type":"ProfilePage","@id":"https://t.gurcinas.foxatlas.co.uk/#webpage","url":"https://t.gurcinas.foxatlas.co.uk/","name":"Tomas Gurcinas | Architecture, Planning & Masterplanning","description":"Architectural design, masterplanning and technical design portfolio of Tomas Gurcinas, featuring housing, regeneration, building conversions, CAD drawings and a CV.","inLanguage":"en-GB","mainEntity":{"@id":"https://t.gurcinas.foxatlas.co.uk/#tomas-gurcinas"},"about":{"@id":"https://t.gurcinas.foxatlas.co.uk/#hermes-house"}},{"@type":"CreativeWork","@id":"https://t.gurcinas.foxatlas.co.uk/#hermes-house","name":"Hermes House, Hopwell Hall, Derbyshire","url":"https://t.gurcinas.foxatlas.co.uk/#hermes-house","description":"Architectural designs, plans and drawings for an 850 m² country residence at Hopwell Hall, Derbyshire.","image":"https://t.gurcinas.foxatlas.co.uk/assets/hermes-house/front-view-2048.webp","inLanguage":"en-GB","creator":{"@id":"https://t.gurcinas.foxatlas.co.uk/#tomas-gurcinas"}}]}</script>
 </head>
-<body id="top">
+<body id="top" class="studio-home">
   <a class="skip" href="#main">Skip to content</a>
-  <header class="masthead">
+  <header class="masthead" aria-label="Site header">
     <div class="wrap masthead-inner">
-      <a class="brand" href="#top">T. GURCINAS <span aria-hidden="true">/</span> CV &amp; PORTFOLIO</a>
-      <nav aria-label="Main navigation">
-        <a href="#about">Profile</a>
+      <a class="brand" href="#top">Tomas Gurcinas</a>
+      <nav aria-label="Portfolio sections">
         <a href="#projects">Projects</a>
         <a href="#cv">CV</a>
-        <a href="#contact">Contact</a>
       </nav>
+    <button class="studio-menu-button" type="button" aria-controls="studio-menu" aria-expanded="false">Menu</button>
     </div>
   </header>
-  <main id="main">
-    <section class="hero" aria-labelledby="hero-title">
-      <div class="wrap hero-grid">
-        <div class="hero-copy">
-          <p class="eyebrow">Professional portfolio · United Kingdom</p>
-          <h1 id="hero-title">Tomas <span>Gurcinas.</span></h1>
-          <p class="hero-lead">Land. Development. Planning. Design. Digital.</p>
-          <p class="hero-lead">A multidisciplinary development professional combining land appraisal, planning strategy, architectural design, masterplanning and construction management.</p>
-          <div class="hero-tags" aria-label="Professional credentials">
-            <span>Chartered MCIOB</span><span>BA (Hons) Architecture</span><span>BSc Interior Design</span><span>PRINCE2 Practitioner</span>
-          </div>
-          <div class="hero-actions">
-            <a class="primary-link" href="#projects">Explore selected work</a>
-            <a class="text-link" href="#cv">View professional CV ↓</a>
-          </div>
+  <main id="main" tabindex="-1">
+    <section class="intro" aria-labelledby="name">
+      <div class="wrap intro-layout">
+        <div class="intro-copy">
+          <p class="studio-position">Land, development, planning, architecture &amp; digital technology</p>
+          <h1 id="name">T.Gurcinas</h1>
+          <p class="intro-summary">Multidisciplinary experience spanning land and development, planning, creative design, architecture, construction management and digital integration.</p>
+          <ul class="intro-qualifications">
+            <li><strong>MCIOB Construction Management</strong></li>
+            <li><strong>BA Hons Architecture</strong></li>
+            <li><strong>BSc Interior Design</strong></li>
+          </ul>
+          <section class="intro-project" id="hermes-house" aria-labelledby="intro-project-title">
+            <h2 id="intro-project-title">Hermes House, Hopwell Hall, Derbyshire</h2>
+            <p>A bespoke <strong>850 m² GIA</strong> luxury country residence in traditional <strong>brick and natural sandstone</strong>, complemented by an <strong>oak-framed garden room</strong> opening onto the Derbyshire estate grounds. The <strong>6-bedroom</strong> home features a private <strong>indoor pool, sauna, gym, cinema, and playroom</strong>, alongside a <strong>triple garage with a 1-bedroom flat above</strong>.</p>
+          </section>
         </div>
-        <div class="hero-visual">
-          <span class="hero-mark">From land opportunity to delivery</span>
-          <img src="./projects/stoneleigh-farm/hero-4k-poster-1280.webp" alt="Architectural visualisation of the approved Stoneleigh Farm courtyard development" width="1280" height="720" fetchpriority="high">
-          <div class="hero-caption"><span>STONELEIGH FARM · DERBYSHIRE</span><span>DESIGN / PLANNING / DELIVERY</span></div>
-        </div>
+        <section class="intro-art" aria-label="Hermes House drawing slideshow">
+          <h2 id="hero-gallery-title" class="hero-gallery-title">Hermes House, Hopwell Hall, Derbyshire</h2>
+          <div class="hero-slides">
+            <img class="hero-slide hero-slide-uncropped is-active" src="./assets/hermes-house/front-view-800.webp" srcset="./assets/hermes-house/front-view-800-preview-480.webp 480w, ./assets/hermes-house/front-view-800.webp 800w, ./assets/hermes-house/front-view-1600.webp 1600w, ./assets/hermes-house/front-view-2048.webp 2048w" sizes="(max-width: 46rem) 90vw, (max-width: 1512px) 50vw, 760px" width="800" height="301" alt="Front 3D view" fetchpriority="high" decoding="async">
+            <img class="hero-slide" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="./assets/hermes-house/ground-floor-800.webp" data-srcset="./assets/hermes-house/ground-floor-800-preview-480.webp 480w, ./assets/hermes-house/ground-floor-800.webp 800w, ./assets/hermes-house/ground-floor-1600.webp 1600w" sizes="(max-width: 46rem) 90vw, (max-width: 1512px) 50vw, 760px" width="800" height="668" alt="Ground floor plan" aria-hidden="true" decoding="async">
+            <img class="hero-slide" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="./assets/hermes-house/first-floor-800.webp" data-srcset="./assets/hermes-house/first-floor-800-preview-480.webp 480w, ./assets/hermes-house/first-floor-800.webp 800w, ./assets/hermes-house/first-floor-1600.webp 1600w" sizes="(max-width: 46rem) 90vw, (max-width: 1512px) 50vw, 760px" width="800" height="668" alt="First floor plan" aria-hidden="true" decoding="async">
+            <img class="hero-slide" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="./assets/hermes-house/second-floor-800.webp" data-srcset="./assets/hermes-house/second-floor-800-preview-480.webp 480w, ./assets/hermes-house/second-floor-800.webp 800w, ./assets/hermes-house/second-floor-1600.webp 1600w" sizes="(max-width: 46rem) 90vw, (max-width: 1512px) 50vw, 760px" width="800" height="668" alt="Second floor plan" aria-hidden="true" decoding="async">
+            <img class="hero-slide" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="./assets/hermes-house/roof-800.webp" data-srcset="./assets/hermes-house/roof-800-preview-480.webp 480w, ./assets/hermes-house/roof-800.webp 800w, ./assets/hermes-house/roof-1600.webp 1600w" sizes="(max-width: 46rem) 90vw, (max-width: 1512px) 50vw, 760px" width="800" height="668" alt="Roof plan" aria-hidden="true" decoding="async">
+            <img class="hero-slide" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="./assets/hermes-house/front-rear-elevations-800.webp" data-srcset="./assets/hermes-house/front-rear-elevations-800-preview-480.webp 480w, ./assets/hermes-house/front-rear-elevations-800.webp 800w, ./assets/hermes-house/front-rear-elevations-1600.webp 1600w" sizes="(max-width: 46rem) 90vw, (max-width: 1512px) 50vw, 760px" width="800" height="668" alt="Front and rear elevations with section" aria-hidden="true" decoding="async">
+            <img class="hero-slide" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="./assets/hermes-house/side-elevations-800.webp" data-srcset="./assets/hermes-house/side-elevations-800-preview-480.webp 480w, ./assets/hermes-house/side-elevations-800.webp 800w, ./assets/hermes-house/side-elevations-1600.webp 1600w" sizes="(max-width: 46rem) 90vw, (max-width: 1512px) 50vw, 760px" width="800" height="668" alt="Side elevations with section" aria-hidden="true" decoding="async">
+            <img class="hero-slide" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="./assets/hermes-house/rear-3d-800.webp" data-srcset="./assets/hermes-house/rear-3d-800-preview-480.webp 480w, ./assets/hermes-house/rear-3d-800.webp 800w, ./assets/hermes-house/rear-3d-1600.webp 1600w" sizes="(max-width: 46rem) 90vw, (max-width: 1512px) 50vw, 760px" width="800" height="668" alt="Rear 3D view" aria-hidden="true" decoding="async">
+          </div>
+          <div class="hero-slide-controls" hidden>
+            <button type="button" data-slide-action="previous" aria-label="Previous board">‹</button>
+            <button type="button" data-slide-action="playback">Pause</button>
+            <button type="button" data-slide-action="next" aria-label="Next board">›</button>
+          </div>
+        </section>
+      </div>
+      <div class="wrap studio-hero-foot">
+        <p class="intro-note">All project drawings, models and construction details were produced using Autodesk Revit.</p>
+        <a class="studio-scroll" href="#projects">Explore projects</a>
       </div>
     </section>
-
-    <section class="credentials" aria-label="Professional qualifications">
-      <div class="wrap credential-grid">
-        <div><strong>MCIOB</strong><span>Chartered Construction Manager</span></div>
-        <div><strong>BA (Hons) Architecture</strong><span>First Class · University of Derby</span></div>
-        <div><strong>BSc Interior Design</strong><span>Design and spatial thinking</span></div>
-        <div><strong>PRINCE2 Practitioner</strong><span>Project management</span></div>
+    <section class="work wrap" id="projects" aria-labelledby="projects-title">
+      <h2 id="projects-title">Projects</h2>
+      <div class="studio-filters" role="group" aria-label="Filter projects" hidden>
+        <button type="button" data-filter="all" aria-pressed="true">All Projects</button>
+        <button type="button" data-filter="masterplanning" aria-pressed="false">Masterplanning</button>
+        <button type="button" data-filter="housing" aria-pressed="false">Housing</button>
+        <button type="button" data-filter="conversions" aria-pressed="false">Conversions</button>
+        <button type="button" data-filter="technical" aria-pressed="false">Technical</button>
+      </div>
+      <div class="project-grid">
+        <article data-category="housing">
+          <a class="project" href="./projects/stoneleigh-farm/">
+            <img src="./projects/stoneleigh-farm/hero-4k-poster-1280.webp" srcset="./projects/stoneleigh-farm/hero-4k-poster-1280-preview-480.webp 480w, ./projects/stoneleigh-farm/hero-4k-poster-1280-720.webp 720w, ./projects/stoneleigh-farm/hero-4k-poster-1280.webp 1280w" sizes="(max-width: 38rem) 90vw, (max-width: 66rem) 46vw, (max-width: 1512px) 32vw, 480px" width="1280" height="720" alt="Architectural visualisation of the Stoneleigh Farm courtyard development" decoding="async" loading="lazy">
+            <div class="project-copy">
+              <h3>Stoneleigh Farm</h3>
+              <p>Nine homes around a farmstead courtyard in Cubley, Derbyshire.</p>
+            </div>
+          </a>
+        </article>
+        <article data-category="housing">
+          <a class="project" href="./projects/netherhouse-mews/">
+            <img src="./projects/netherhouse-mews/aerial-hero-mobile.webp" srcset="./projects/netherhouse-mews/aerial-hero-mobile-preview-480.webp 480w, ./projects/netherhouse-mews/aerial-hero-mobile-720.webp 720w, ./projects/netherhouse-mews/aerial-hero-mobile.webp 1100w" sizes="(max-width: 38rem) 90vw, (max-width: 66rem) 46vw, (max-width: 1512px) 32vw, 480px" width="1100" height="619" alt="Aerial visualisation of the Netherhouse Mews development" decoding="async" loading="lazy">
+            <div class="project-copy">
+              <h3>Netherhouse Mews</h3>
+              <p>Four new homes on the site of a former dairy farm in Derbyshire.</p>
+            </div>
+          </a>
+        </article>
+        <article data-category="housing">
+          <a class="project" href="./projects/nuncargate-collection/">
+            <img src="./projects/nuncargate-collection/hero-poster-mobile.webp" srcset="./projects/nuncargate-collection/hero-poster-mobile-preview-480.webp 480w, ./projects/nuncargate-collection/hero-poster-mobile-720.webp 720w, ./projects/nuncargate-collection/hero-poster-mobile.webp 1280w" sizes="(max-width: 38rem) 90vw, (max-width: 66rem) 46vw, (max-width: 1512px) 32vw, 480px" width="1280" height="720" alt="Architectural visualisation of two proposed homes on Nuncargate Road" loading="lazy" decoding="async">
+            <div class="project-copy">
+              <h3>The Nuncargate Collection</h3>
+              <p>Two detached self-build homes in Ashfield, Nottinghamshire.</p>
+            </div>
+          </a>
+        </article>
+        <article data-category="masterplanning">
+          <a class="project" href="./projects/other-projects/">
+            <img src="./projects/other-projects/masterplanning-hero-1280.webp?v=lakeside" srcset="./projects/other-projects/masterplanning-hero-768.webp?v=lakeside 768w, ./projects/other-projects/masterplanning-hero-1280.webp?v=lakeside 1280w" sizes="(max-width: 38rem) 90vw, (max-width: 66rem) 46vw, (max-width: 1512px) 32vw, 480px" width="1280" height="800" alt="Lakeside masterplan and concept illustrations for leisure, accommodation and wildlife habitat" loading="lazy" decoding="async">
+            <div class="project-copy">
+              <h3>Masterplanning &amp; Developments</h3>
+              <p>Nine projects spanning residential development, regeneration and masterplanning.</p>
+            </div>
+          </a>
+        </article>
+        <article data-category="conversions">
+          <a class="project" href="./projects/extensions-conversions/">
+            <img src="./projects/arnot-hill-road/hero-poster-mobile.webp" srcset="./projects/arnot-hill-road/hero-poster-mobile-preview-480.webp 480w, ./projects/arnot-hill-road/hero-poster-mobile-720.webp 720w, ./projects/arnot-hill-road/hero-poster-mobile.webp 1280w" sizes="(max-width: 38rem) 90vw, (max-width: 66rem) 46vw, (max-width: 1512px) 32vw, 480px" width="1280" height="720" alt="Front architectural visualisation of the Arnot Hill Road extension" loading="lazy" decoding="async">
+            <div class="project-copy">
+              <h3>Extensions / Conversions</h3>
+              <p>Residential extensions, conversions and renovations.</p>
+            </div>
+          </a>
+        </article>
+        <article data-category="technical">
+          <a class="project project-drawings" href="./projects/technical-design/">
+            <img src="./projects/bungalow-extension/cover.webp" srcset="./projects/bungalow-extension/cover-preview-480.webp 480w, ./projects/bungalow-extension/cover-720.webp 720w, ./projects/bungalow-extension/cover.webp 1765w" sizes="(max-width: 38rem) 90vw, (max-width: 66rem) 46vw, (max-width: 1512px) 32vw, 480px" width="1765" height="1100" alt="Bungalow section and construction details" loading="lazy" decoding="async">
+            <div class="project-copy">
+              <h3>Technical Design</h3>
+              <p>Construction details and Building Control drawing packages.</p>
+            </div>
+          </a>
+        </article>
       </div>
     </section>
-
-    <section class="section about" id="about">
-      <div class="wrap about-grid">
-        <div>
-          <p class="section-kicker">01 / Professional profile</p>
-          <h2>Connecting land, planning, design and delivery.</h2>
-        </div>
-        <div class="about-copy">
-          <p>Chartered Construction Manager, architectural designer and multidisciplinary development professional with extensive experience across land assessment, property development, planning, architecture, design, construction management and project coordination.</p>
-          <p>My professional background combines practical construction knowledge, creative architectural thinking and a development-led understanding of the processes that shape land and property opportunities. I work across the development lifecycle: from site identification, land appraisal, feasibility and planning strategy through concept design, masterplanning, technical coordination and project delivery.</p>
-          <p>I bring a commercially aware, analytical and creative approach to assessing sites, identifying opportunities and constraints, testing development scenarios, developing design solutions and coordinating multidisciplinary teams. My experience ranges from individual properties and rural developments to multi-unit residential schemes and large-scale masterplanning, including projects of up to approximately 3,000 homes.</p>
-          <p>Digital integration is an increasingly important part of my practice. I use BIM, Autodesk Revit, digital modelling, GIS-oriented research, data-led site analysis and AI-assisted research and analytical workflows to improve the quality of decisions, coordination and project outcomes.</p>
-          <div class="capability-grid">
-            <div class="capability"><strong>Land &amp; development</strong><span>Site identification, appraisal, feasibility and development potential</span></div>
-            <div class="capability"><strong>Planning strategy</strong><span>Policy research, planning applications and consultant coordination</span></div>
-            <div class="capability"><strong>Architecture &amp; design</strong><span>Concept development, spatial design and technical resolution</span></div>
-            <div class="capability"><strong>Masterplanning</strong><span>Residential layouts, site strategy and development optimisation</span></div>
-            <div class="capability"><strong>Project &amp; construction management</strong><span>Multidisciplinary coordination and delivery oversight</span></div>
-            <div class="capability"><strong>BIM &amp; digital integration</strong><span>Revit, digital modelling and information coordination</span></div>
-            <div class="capability"><strong>Data &amp; analytical research</strong><span>GIS-oriented research, constraints and opportunity analysis</span></div>
-            <div class="capability"><strong>AI &amp; emerging technology</strong><span>AI-assisted research, analysis and workflow optimisation</span></div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="section projects" id="projects">
+    <section class="cv" id="cv" aria-labelledby="cv-title">
       <div class="wrap">
-        <div class="section-heading">
-          <div><p class="section-kicker">02 / Selected work</p><h2>Projects &amp; experience.</h2></div>
-          <p class="section-intro">A selection of residential, rural, masterplanning and technical design work, illustrating the range of scales, constraints and development stages I have worked across.</p>
-        </div>
-        <div class="project-grid">
-          <a class="project-card" href="./projects/stoneleigh-farm/">
-            <img src="./projects/stoneleigh-farm/hero-4k-poster-1280.webp" alt="Stoneleigh Farm courtyard homes" loading="lazy" width="1280" height="720">
-            <div class="project-copy"><span class="project-type">Rural development · Approved</span><h3>Stoneleigh Farm</h3><p>Replacement of six poultry sheds with nine purpose-designed rural homes in a courtyard arrangement, Derbyshire Dales.</p></div>
-          </a>
-          <a class="project-card" href="./projects/netherhouse-mews/">
-            <img src="./projects/netherhouse-mews/aerial-hero-mobile.webp" alt="Aerial visualisation of Netherhouse Mews" loading="lazy" width="1100" height="619">
-            <div class="project-copy"><span class="project-type">Rural housing · Approved</span><h3>Netherhouse Mews</h3><p>Four detached homes on a former dairy farm within a sensitive landscape setting.</p></div>
-          </a>
-          <a class="project-card" href="./projects/nuncargate-collection/">
-            <img src="./projects/nuncargate-collection/hero-poster-mobile.webp" alt="Two proposed homes at Nuncargate Road" loading="lazy" width="1280" height="720">
-            <div class="project-copy"><span class="project-type">Residential · Planning</span><h3>The Nuncargate Collection</h3><p>Two detached self-build homes, from initial concept and design development to planning submission.</p></div>
-          </a>
-          <a class="project-card" href="./projects/other-projects/">
-            <img src="./projects/other-projects/masterplanning-hero-1280.webp" alt="Masterplanning concept visualisation" loading="lazy" width="1280" height="800">
-            <div class="project-copy"><span class="project-type">Strategic development</span><h3>Masterplanning &amp; Developments</h3><p>Residential and mixed-use schemes, including projects from 8 homes to large developments and regeneration sites.</p></div>
-          </a>
-          <a class="project-card" href="./projects/extensions-conversions/">
-            <img src="./projects/arnot-hill-road/hero-poster-mobile.webp" alt="Arnot Hill Road architectural proposal" loading="lazy" width="1280" height="720">
-            <div class="project-copy"><span class="project-type">Architecture · Residential</span><h3>Extensions &amp; Conversions</h3><p>Householder projects, remodelling, extensions and sensitive design responses to site constraints.</p></div>
-          </a>
-          <a class="project-card" href="./projects/technical-design/">
-            <img src="./projects/bungalow-extension/cover.webp" alt="Technical section and construction details" loading="lazy" width="1765" height="1100">
-            <div class="project-copy"><span class="project-type">BIM · Technical design</span><h3>Technical Design</h3><p>Autodesk Revit models, construction details, coordinated drawings and Building Control packages.</p></div>
-          </a>
-        </div>
-      </div>
-    </section>
-
-    <section class="cv" id="cv">
-      <div class="wrap">
-        <div class="cv-head">
-          <div><p class="section-kicker">03 / Curriculum vitae</p><h2>Professional background.</h2></div>
-          <p>Construction knowledge, architectural education and development experience—supported by project leadership, digital coordination and a practical understanding of delivery.</p>
-        </div>
+        <header class="cv-heading">
+          <div>
+            <h2 class="cv-label" id="cv-title">Curriculum vitae</h2>
+            <p class="cv-name">Tomas Gurcinas</p>
+          </div>
+          <a class="download" href="./assets/Tomas_Gurcinas_CV.pdf" download>Download CV · PDF</a>
+        </header>
         <div class="cv-grid">
-          <div class="cv-profile">
-            <h3>Profile</h3>
-            <p>My career has developed from practical construction and joinery into architectural design, project coordination and management. This combination gives me a grounded understanding of how design decisions translate into buildable, commercially considered outcomes.</p>
-            <p>I have led and coordinated design teams, managed consultant input, worked with clients, developers and local authorities, and supported projects from early feasibility through planning and technical development. I am particularly interested in roles that connect land, design, planning, technical coordination and development strategy.</p>
-            <h3>Core strengths</h3>
-            <ul>
-              <li>Land and property opportunity assessment</li>
-              <li>Development feasibility and planning-led design</li>
-              <li>Residential masterplanning and design management</li>
-              <li>Multidisciplinary team and consultant coordination</li>
-              <li>Construction knowledge and technical problem-solving</li>
-              <li>BIM, Revit and digital coordination</li>
-              <li>AI-assisted research, analysis and workflow development</li>
-            </ul>
-            <a class="download" href="./assets/Tomas_Gurcinas_CV.pdf" download>Download full CV · PDF ↓</a>
-          </div>
-          <div class="cv-details">
-            <section><h3>Qualifications &amp; professional status</h3><ul>
-              <li><strong>MCIOB</strong> — Chartered Member, Chartered Institute of Building</li>
-              <li><strong>BA (Hons) Architecture</strong> — First Class, University of Derby, 2015</li>
-              <li><strong>BSc Interior Design</strong> — University of Applied Sciences, Lithuania</li>
-              <li><strong>PRINCE2 Practitioner</strong> — Project management</li>
-            </ul></section>
-            <section><h3>Professional experience</h3>
-              <div class="experience-item"><strong>Emperus Limited</strong><span>2020–Present</span><span>Land, development, planning and architectural design consultancy</span></div>
-              <div class="experience-item"><strong>Green 4 Developments</strong><span>2015/16–2020/21</span><span>Design Manager / Head of Architectural Department; residential developments and large-scale masterplanning</span></div>
-              <div class="experience-item"><strong>Carter Construction</strong><span>2014–2016</span><span>Design coordination and architectural design</span></div>
-              <div class="experience-item"><strong>University of Derby</strong><span>2015–2016</span><span>Associate Lecturer · Part-time</span></div>
-              <div class="experience-item"><strong>YMD Boon</strong><span>2013–2014</span><span>BIM Technician and Architectural Designer</span></div>
-              <div class="experience-item"><strong>Lathams Architects</strong><span>2012–2013</span><span>Architectural Assistant and Researcher</span></div>
-            </section>
-            <section><h3>Digital tools &amp; technology</h3><ul>
-              <li><strong>BIM &amp; design:</strong> Autodesk Revit, AutoCAD, D5 Render, Lumion</li>
-              <li><strong>Digital workflows:</strong> BIM coordination, digital modelling, GIS-oriented research and mapping</li>
-              <li><strong>Productivity:</strong> Microsoft Office, Adobe Creative Suite</li>
-              <li><strong>Emerging technology:</strong> AI-assisted research, analysis, design exploration and workflow optimisation</li>
-            </ul></section>
-            <section><h3>Languages</h3><ul><li>English · Lithuanian · Russian</li></ul></section>
+          <section class="cv-profile" aria-labelledby="about-me"><h3 id="about-me">About Me</h3><p>Chartered Construction Manager, architectural designer and multidisciplinary development professional with experience across land assessment, property development, planning, architecture, design, construction management and project coordination. My career combines hands-on construction knowledge with creative design thinking, analytical assessment and a practical understanding of the development process.</p><p>From identifying and appraising land opportunities, assessing constraints and development potential, and exploring planning strategies, to concept design, masterplanning, technical coordination and project delivery, I work across disciplines to develop opportunities into practical solutions. My experience ranges from individual properties and rural developments to multi-unit residential schemes and large-scale masterplanning.</p><p>I actively integrate digital tools and emerging technologies into my work, including BIM, Revit, digital modelling, GIS-oriented research, data-led site analysis and AI-assisted research, analysis and workflow optimisation. I am interested in how technology can improve decision-making, coordination and the delivery of land and development projects.</p><p>My approach is multidisciplinary, commercially aware, creative and analytical—bridging land, planning, design, construction and digital workflows.</p><h4>Core capabilities</h4><ul><li>Land identification, site appraisal, feasibility and development capacity assessment</li><li>Planning strategy, policy research, applications and consultant coordination</li><li>Architecture, concept design, creative problem-solving and design development</li><li>Masterplanning, residential layouts, development optimisation and site strategy</li><li>Construction management, technical coordination and project delivery</li><li>BIM, digital modelling, GIS-oriented analysis and digital information workflows</li><li>AI-assisted research, analytical tools, workflow automation and emerging technology</li></ul></section>
+<div class="cv-summary">
+            <div>
+              <h3>Qualifications</h3>
+              <ul>
+                <li>MCIOB · Chartered Construction Manager</li>
+                <li>PRINCE2 Practitioner · 2020</li>
+                <li>BA Hons Architecture and Venue Design · University of Derby</li>
+                <li>BSc Interior Design · University of Applied Sciences, Lithuania</li>
+              </ul>
+            </div>
+            <div>
+              <h3>Professional experience</h3>
+              <dl class="experience">
+                <div><dt>Emperus Limited</dt><dd class="dates">2020–2026</dd><dd>Land, Development, Planning & Architectural Design Consultant</dd></div>
+                <div><dt>Green 4 Developments</dt><dd class="dates">2016–2020</dd><dd>Design Manager / Head of Architectural Department</dd></div>
+                <div><dt>Carter Construction</dt><dd class="dates">2014–2016</dd><dd>Design Coordinator and Architectural Designer</dd></div>
+                <div><dt>University of Derby</dt><dd class="dates">2015–2016</dd><dd>Associate Lecturer, part-time</dd></div>
+                <div><dt>YMD Boon</dt><dd class="dates">2013–2014</dd><dd>BIM Technician and Architectural Designer</dd></div>
+                <div><dt>Lathams Architects</dt><dd class="dates">2012–2013</dd><dd>Architectural Assistant and Researcher</dd></div>
+              </dl>
+            </div>
+            <div>
+              <h3>Digital skills</h3>
+              <p>Revit, BIM coordination, AutoCAD, D5 Render, Lumion, Adobe Creative Suite, GIS and digital mapping, Microsoft Office, AI-assisted research, analysis, design exploration and workflow optimisation.</p>
+            </div>
+            <figure class="cv-contact" id="cv-contact">
+              <img src="./assets/tomas-gurcinas-portrait.jpeg" width="804" height="960" alt="Black-and-white portrait of Tomas Gurcinas" loading="lazy" decoding="async" srcset="./assets/tomas-gurcinas-portrait-preview-480.webp 480w, ./assets/tomas-gurcinas-portrait-preview-800.webp 800w, ./assets/tomas-gurcinas-portrait.jpeg 804w" sizes="(max-width: 46rem) 90vw, (max-width: 96rem) 36vw, 550px">
+              <svg class="cv-contact-drawing" viewBox="0 0 1147 1371" preserveAspectRatio="none" aria-hidden="true">
+                <g class="cv-contact-word" fill="none" stroke="#ff3933" stroke-width="18" stroke-linecap="round" stroke-linejoin="round">
+                  <!-- Handwritten “boring” -->
+                  <path d="M271 515 Q262 632 256 752 Q283 633 339 653 C400 689 321 797 260 741"/>
+                  <path d="M445 642 C379 650 364 749 408 761 C451 776 503 684 474 651 Q465 641 445 642"/>
+                  <path d="M512 655 Q505 707 490 754 Q526 644 575 655 L589 660"/>
+                  <path d="M624 660 Q598 729 604 745 Q609 761 629 749 M633 608 L634 606"/>
+                  <path d="M679 660 L652 754 Q708 664 739 655 Q771 650 750 707 Q726 767 764 747"/>
+                  <path d="M886 671 C854 630 807 666 789 705 C769 743 813 774 872 700 M890 666 C872 772 832 857 775 851 Q748 848 753 821"/>
+                </g>
+                <g class="cv-contact-sketch" fill="none" stroke="#e52520" stroke-width="9" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M465 561 C461 540 447 520 427 513 C406 505 385 522 372 542 C357 564 363 588 373 607 C386 630 409 631 431 619 C452 608 466 584 465 561 Z"/>
+                  <path d="M465 563 Q482 549 496 559"/>
+                  <path d="M496 559 C502 531 525 508 551 508 C579 506 604 513 616 539 C631 569 618 604 594 619 C567 636 539 630 518 610 C503 596 493 576 496 559 Z"/>
+                  <path d="M621 565 Q661 568 719 579"/>
+                  <path d="M777 624 C781 637 789 646 786 660"/>
+                  <g stroke-width="4">
+                    <path d="M369 567 L433 518"/>
+                    <path d="M372 590 L447 533"/>
+                    <path d="M391 615 L460 561"/>
+                    <path d="M500 554 L550 510"/>
+                    <path d="M513 596 L586 514"/>
+                    <path d="M537 620 L608 535"/>
+                    <path d="M570 627 L620 572"/>
+                  </g>
+                </g>
+                  <g class="cv-contact-sketch" fill="none" stroke="#e52520" stroke-width="11" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M420 439 C395 414 393 343 381 299 Q365 251 363 213 C382 251 424 326 458 389"/>
+                    <path d="M389 329 Q409 339 417 313"/>
+                    <path d="M638 442 C697 397 757 331 795 251 C775 310 765 402 738 449 L704 491 Q665 490 644 463 Q639 453 638 442 Z"/>
+                    <path d="M725 361 Q724 388 754 385"/>
+                    <path d="M453 648 C443 662 443 685 461 692 C487 705 508 681 490 664 Q485 658 475 660"/>
+                    <path d="M718 675 C705 690 718 718 735 722 Q758 719 752 686"/>
+                    <path d="M730 715 C704 743 741 774 755 754 Q765 741 742 729"/>
+                    <path d="M741 765 Q751 772 753 789 M731 787 L746 872 L759 870 L751 788 Z M717 811 L774 807 L777 820 L720 824 Z" stroke-width="10"/>
+                  </g>
+                <g class="cv-contact-eraser">
+                  <g transform="rotate(31)">
+                    <rect x="-20" y="-47" width="40" height="47" rx="7" fill="#ffb2a7" stroke="#942f35" stroke-width="3"/>
+                    <path d="M-18 -20 H18" stroke="#942f35" stroke-width="4"/>
+                  </g>
+                </g>
+                <g class="cv-contact-pen">
+                  <g transform="rotate(39)">
+                    <path d="M0 0 L-8 -20 H8 Z" fill="#d92d27"/>
+                    <rect x="-9" y="-105" width="18" height="87" rx="6" fill="#21211f" stroke="#fff" stroke-opacity=".45" stroke-width="2"/>
+                    <path d="M-8 -82 H8 M-8 -32 H8" stroke="#e52520" stroke-width="5"/>
+                    <path d="M-3 -73 V-44" stroke="#fff" stroke-opacity=".4" stroke-width="2" stroke-linecap="round"/>
+                  </g>
+                </g>
+              </svg>
+              <button class="cv-contact-emoji" type="button" aria-label="Make the emoji laugh">
+                <span aria-hidden="true">👽</span>
+              </button>
+              <button class="cv-contact-motion" type="button" aria-label="Pause portrait animation" aria-pressed="false" hidden>
+                <svg width="18" height="18" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
+                  <path class="cv-contact-pause-icon" d="M5 4h3v12H5zm7 0h3v12h-3z"/>
+                  <path class="cv-contact-play-icon" d="m6 3 11 7-11 7z"/>
+                </svg>
+              </button>
+              <figcaption>
+                <strong>Tomas Gurcinas</strong>
+                <address>
+                  <a href="tel:+447738968951">07738968951</a>
+                  <a href="mailto:t.gurcinas@gmail.com">t.gurcinas@gmail.com</a>
+                  <div class="cv-contact-social">
+                    <a href="https://www.linkedin.com/in/tomas-gurcinas-083a6666/" aria-label="Tomas Gurcinas on LinkedIn">
+                      <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false">
+                        <rect x="3" y="3" width="18" height="18" rx="2" fill="none" stroke="currentColor" stroke-width="1.75"/>
+                        <circle cx="7.8" cy="8" r="1.2"/>
+                        <path d="M6.7 10.2h2.2v7H6.7zm4 0h2.1v1a2.5 2.5 0 0 1 2.3-1.2c2.1 0 2.9 1.3 2.9 3.3v3.9h-2.2v-3.6c0-1-.3-1.7-1.3-1.7s-1.6.7-1.6 1.7v3.6h-2.2z"/>
+                      </svg>
+                    </a>
+                    <a href="https://www.instagram.com/tomas_gurcinas/" aria-label="Tomas Gurcinas on Instagram">
+                      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true" focusable="false">
+                        <rect x="3" y="3" width="18" height="18" rx="5"/>
+                        <circle cx="12" cy="12" r="4"/>
+                        <circle cx="17.4" cy="6.7" r="1" fill="currentColor" stroke="none"/>
+                      </svg>
+                    </a>
+                  </div>
+                </address>
+              </figcaption>
+            </figure>
           </div>
         </div>
       </div>
-    </section>
-
-    <section class="contact-strip" id="contact">
-      <div class="wrap contact-inner"><h2>Let’s discuss the next opportunity.</h2><div><a href="mailto:t.gurcinas@gmail.com">t.gurcinas@gmail.com</a><br><a href="tel:+447738968951">+44 (0)7738 968951</a></div></div>
     </section>
   </main>
-  <footer><div class="wrap footer-inner"><span>© 2026 Tomas Gurcinas · CV &amp; Portfolio</span><a href="#top">Back to top ↑</a></div></footer>
+  <footer>
+    <div class="wrap footer-inner">
+      <div class="footer-identity">
+        <span>Tomas Gurcinas</span>
+        <address class="footer-contact">
+          <a href="tel:+447738968951">07738968951</a>
+          <a href="mailto:t.gurcinas@gmail.com">t.gurcinas@gmail.com</a>
+        </address>
+        <div class="footer-social">
+          <a href="https://www.instagram.com/tomas_gurcinas/" aria-label="Tomas Gurcinas on Instagram">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true" focusable="false">
+              <rect x="3" y="3" width="18" height="18" rx="5"/>
+              <circle cx="12" cy="12" r="4"/>
+              <circle cx="17.4" cy="6.7" r="1" fill="currentColor" stroke="none"/>
+            </svg>
+          </a>
+          <a href="https://www.linkedin.com/in/tomas-gurcinas-083a6666/" aria-label="Tomas Gurcinas on LinkedIn">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false">
+              <rect x="3" y="3" width="18" height="18" rx="2" fill="none" stroke="currentColor" stroke-width="1.75"/>
+              <circle cx="7.8" cy="8" r="1.2"/>
+              <path d="M6.7 10.2h2.2v7H6.7zm4 0h2.1v1a2.5 2.5 0 0 1 2.3-1.2c2.1 0 2.9 1.3 2.9 3.3v3.9h-2.2v-3.6c0-1-.3-1.7-1.3-1.7s-1.6.7-1.6 1.7v3.6h-2.2z"/>
+            </svg>
+          </a>
+        </div>
+      </div>
+      <a href="#top">Back to top</a>
+    </div>
+  </footer>
 </body>
 </html>
