@@ -1,12 +1,6 @@
 <!DOCTYPE html>
-<html lang="en-GB">
+<html lang="en-GB" data-static-motion>
 <head>
-  <style>
-    body{margin:0;visibility:hidden;animation:studio-content-fallback 0s 1.2s forwards}
-    @keyframes studio-content-fallback{to{visibility:visible}}
-    @media(max-width:66rem){body .masthead{display:flex!important;min-height:68px!important;padding-block:0!important}.masthead nav{display:none}.masthead-inner{padding-block:0!important}}
-  </style>
-  <noscript><style>@media(max-width:66rem){.masthead nav{display:block}.studio-menu-button{display:none!important}}</style></noscript>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#171917">
@@ -28,16 +22,27 @@
   <meta name="twitter:description" content="Architectural design, masterplanning and technical design portfolio of Tomas Gurcinas, featuring housing, regeneration, building conversions, CAD drawings and a CV.">
   <meta name="twitter:image" content="https://t.gurcinas.foxatlas.co.uk/projects/stoneleigh-farm/hero-4k-poster-1280.webp">
   <meta name="twitter:image:alt" content="Architectural visualisation of the Stoneleigh Farm courtyard development">
-  <link rel="stylesheet" href="./assets/portfolio.css?v=footer-social">
+  <link rel="stylesheet" href="./assets/portfolio.css?v=cv-20261130">
   <link rel="stylesheet" href="./assets/portfolio-navigation.css?v=prelaunch">
   <link rel="preload" href="./assets/fonts/space-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="./assets/fonts/dm-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="./assets/studio.css?v=prelaunch-2">
+  <style>
+    @view-transition { navigation: none; }
+    html[data-static-motion] { scroll-behavior: auto; }
+    html[data-static-motion] *, html[data-static-motion] *::before, html[data-static-motion] *::after {
+      animation: none;
+      transition: none;
+    }
+    @media (hover: hover) {
+      html[data-static-motion] .project:hover .studio-image-frame img { transform: none; }
+    }
+  </style>
+  <noscript><style>@media(max-width:66rem){.masthead nav{display:block}.studio-menu-button{display:none!important}}</style></noscript>
   <script defer src="./assets/portfolio-navigation.js"></script>
   <script defer src="./assets/portfolio-viewers.js?v=prelaunch-2"></script>
-  <script defer src="./assets/hero-slideshow.js"></script>
-  <script defer src="./assets/portrait-emoji.js?v=portrait-loop-2"></script>
-  <script defer src="./assets/studio.js?v=prelaunch"></script>
+  <script defer src="./assets/hero-slideshow.js?v=manual-gallery"></script>
+  <script defer src="./assets/studio.js?v=static-home"></script>
   <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Person","@id":"https://t.gurcinas.foxatlas.co.uk/#tomas-gurcinas","name":"Tomas Gurcinas","url":"https://t.gurcinas.foxatlas.co.uk/","jobTitle":"Architectural Designer and Chartered Construction Manager","worksFor":{"@id":"https://t.gurcinas.foxatlas.co.uk/#emperus"},"sameAs":["https://www.linkedin.com/in/tomas-gurcinas-083a6666/","https://www.instagram.com/tomas_gurcinas/"]},{"@type":"Organization","@id":"https://t.gurcinas.foxatlas.co.uk/#emperus","name":"Emperus Limited","description":"Architectural design, planning and technical design practice led by Tomas Gurcinas.","knowsAbout":["Architectural design","Masterplanning","Planning coordination","Technical design"]},{"@type":"ProfilePage","@id":"https://t.gurcinas.foxatlas.co.uk/#webpage","url":"https://t.gurcinas.foxatlas.co.uk/","name":"Tomas Gurcinas | Architecture, Planning & Masterplanning","description":"Architectural design, masterplanning and technical design portfolio of Tomas Gurcinas, featuring housing, regeneration, building conversions, CAD drawings and a CV.","inLanguage":"en-GB","mainEntity":{"@id":"https://t.gurcinas.foxatlas.co.uk/#tomas-gurcinas"},"about":{"@id":"https://t.gurcinas.foxatlas.co.uk/#hermes-house"}},{"@type":"CreativeWork","@id":"https://t.gurcinas.foxatlas.co.uk/#hermes-house","name":"Hermes House, Hopwell Hall, Derbyshire","url":"https://t.gurcinas.foxatlas.co.uk/#hermes-house","description":"Architectural designs, plans and drawings for an 850 m² country residence at Hopwell Hall, Derbyshire.","image":"https://t.gurcinas.foxatlas.co.uk/assets/hermes-house/front-view-2048.webp","inLanguage":"en-GB","creator":{"@id":"https://t.gurcinas.foxatlas.co.uk/#tomas-gurcinas"}}]}</script>
 </head>
 <body id="top" class="studio-home">
@@ -69,7 +74,7 @@
             <p>A bespoke <strong>850 m² GIA</strong> luxury country residence in traditional <strong>brick and natural sandstone</strong>, complemented by an <strong>oak-framed garden room</strong> opening onto the Derbyshire estate grounds. The <strong>6-bedroom</strong> home features a private <strong>indoor pool, sauna, gym, cinema, and playroom</strong>, alongside a <strong>triple garage with a 1-bedroom flat above</strong>.</p>
           </section>
         </div>
-        <section class="intro-art" aria-label="Hermes House drawing slideshow">
+        <section class="intro-art" aria-label="Hermes House drawing gallery">
           <h2 id="hero-gallery-title" class="hero-gallery-title">Hermes House, Hopwell Hall, Derbyshire</h2>
           <div class="hero-slides">
             <img class="hero-slide hero-slide-uncropped is-active" src="./assets/hermes-house/front-view-800.webp" srcset="./assets/hermes-house/front-view-800-preview-480.webp 480w, ./assets/hermes-house/front-view-800.webp 800w, ./assets/hermes-house/front-view-1600.webp 1600w, ./assets/hermes-house/front-view-2048.webp 2048w" sizes="(max-width: 46rem) 90vw, (max-width: 1512px) 50vw, 760px" width="800" height="301" alt="Front 3D view" fetchpriority="high" decoding="async">
@@ -83,7 +88,6 @@
           </div>
           <div class="hero-slide-controls" hidden>
             <button type="button" data-slide-action="previous" aria-label="Previous board">‹</button>
-            <button type="button" data-slide-action="playback">Pause</button>
             <button type="button" data-slide-action="next" aria-label="Next board">›</button>
           </div>
         </section>
@@ -166,10 +170,10 @@
             <h2 class="cv-label" id="cv-title">Curriculum vitae</h2>
             <p class="cv-name">Tomas Gurcinas</p>
           </div>
-          <a class="download" href="./assets/Tomas_Gurcinas_CV.pdf" download>Download CV · PDF</a>
+          <a class="download" href="./assets/Tomas_Gurcinas_CV.pdf?v=20261130" download="Tomas_Gurcinas_CV.pdf">Download CV · PDF</a>
         </header>
         <div class="cv-grid">
-          <section class="cv-profile" aria-labelledby="about-me"><h3 id="about-me">About Me</h3><p>Chartered Construction Manager, architectural designer and multidisciplinary development professional with experience across land assessment, property development, planning, architecture, design, construction management and project coordination. My career combines hands-on construction knowledge with creative design thinking, analytical assessment and a practical understanding of the development process.</p><p>From identifying and appraising land opportunities, assessing constraints and development potential, and exploring planning strategies, to concept design, masterplanning, technical coordination and project delivery, I work across disciplines to develop opportunities into practical solutions. My experience ranges from individual properties and rural developments to multi-unit residential schemes and large-scale masterplanning.</p><p>I actively integrate digital tools and emerging technologies into my work, including BIM, Revit, digital modelling, GIS-oriented research, data-led site analysis and AI-assisted research, analysis and workflow optimisation. I am interested in how technology can improve decision-making, coordination and the delivery of land and development projects.</p><p>My approach is multidisciplinary, commercially aware, creative and analytical—bridging land, planning, design, construction and digital workflows.</p><h4>Core capabilities</h4><ul><li>Land identification, site appraisal, feasibility and development capacity assessment</li><li>Planning strategy, policy research, applications and consultant coordination</li><li>Architecture, concept design, creative problem-solving and design development</li><li>Masterplanning, residential layouts, development optimisation and site strategy</li><li>Construction management, technical coordination and project delivery</li><li>BIM, digital modelling, GIS-oriented analysis and digital information workflows</li><li>AI-assisted research, analytical tools, workflow automation and emerging technology</li></ul></section>
+          <section class="cv-profile" aria-labelledby="about-me"><h3 id="about-me">About Me</h3><p>Chartered Construction Manager, architectural designer and multidisciplinary development professional with experience across land assessment, property development, planning, architecture, design, construction management and project coordination. My career combines hands-on construction knowledge with creative design thinking, analytical assessment and a practical understanding of the development process.</p><p>From identifying and appraising land opportunities, assessing constraints and development potential, and exploring planning strategies, to concept design, masterplanning, technical coordination and project delivery, I work across disciplines to develop opportunities into practical solutions. My experience ranges from individual properties and rural developments to multi-unit residential schemes and large-scale masterplanning.</p><p>I actively integrate digital tools and emerging technologies into my work, including BIM, Revit, digital modelling, GIS-oriented research, data-led site analysis and AI-assisted research, analysis and workflow optimisation. I am interested in how technology can improve decision-making, coordination and the delivery of land and development projects.</p><p>My approach is multidisciplinary, commercially aware, creative and analytical—bridging land, planning, design, construction and digital workflows.</p><h4>Core capabilities</h4><ul><li>Land identification, site appraisal, feasibility and development capacity assessment</li><li>Planning strategy, policy research, applications and consultant coordination</li><li>Architecture, concept design, creative problem-solving and design development</li><li>Masterplanning, residential layouts, development optimisation and site strategy</li><li>Design and Construction management, technical coordination and project delivery</li><li>BIM, digital modelling, GIS-oriented analysis and digital information workflows</li><li>AI-assisted research, analytical tools, workflow automation and emerging technology</li></ul></section>
 <div class="cv-summary">
             <div>
               <h3>Qualifications</h3>
@@ -196,67 +200,7 @@
               <p>Revit, BIM coordination, AutoCAD, D5 Render, Lumion, Adobe Creative Suite, GIS and digital mapping, Microsoft Office, AI-assisted research, analysis, design exploration and workflow optimisation.</p>
             </div>
             <figure class="cv-contact" id="cv-contact">
-              <img src="./assets/tomas-gurcinas-portrait.jpeg" width="804" height="960" alt="Black-and-white portrait of Tomas Gurcinas" loading="lazy" decoding="async" srcset="./assets/tomas-gurcinas-portrait-preview-480.webp 480w, ./assets/tomas-gurcinas-portrait-preview-800.webp 800w, ./assets/tomas-gurcinas-portrait.jpeg 804w" sizes="(max-width: 46rem) 90vw, (max-width: 96rem) 36vw, 550px">
-              <svg class="cv-contact-drawing" viewBox="0 0 1147 1371" preserveAspectRatio="none" aria-hidden="true">
-                <g class="cv-contact-word" fill="none" stroke="#ff3933" stroke-width="18" stroke-linecap="round" stroke-linejoin="round">
-                  <!-- Handwritten “boring” -->
-                  <path d="M271 515 Q262 632 256 752 Q283 633 339 653 C400 689 321 797 260 741"/>
-                  <path d="M445 642 C379 650 364 749 408 761 C451 776 503 684 474 651 Q465 641 445 642"/>
-                  <path d="M512 655 Q505 707 490 754 Q526 644 575 655 L589 660"/>
-                  <path d="M624 660 Q598 729 604 745 Q609 761 629 749 M633 608 L634 606"/>
-                  <path d="M679 660 L652 754 Q708 664 739 655 Q771 650 750 707 Q726 767 764 747"/>
-                  <path d="M886 671 C854 630 807 666 789 705 C769 743 813 774 872 700 M890 666 C872 772 832 857 775 851 Q748 848 753 821"/>
-                </g>
-                <g class="cv-contact-sketch" fill="none" stroke="#e52520" stroke-width="9" stroke-linecap="round" stroke-linejoin="round">
-                  <path d="M465 561 C461 540 447 520 427 513 C406 505 385 522 372 542 C357 564 363 588 373 607 C386 630 409 631 431 619 C452 608 466 584 465 561 Z"/>
-                  <path d="M465 563 Q482 549 496 559"/>
-                  <path d="M496 559 C502 531 525 508 551 508 C579 506 604 513 616 539 C631 569 618 604 594 619 C567 636 539 630 518 610 C503 596 493 576 496 559 Z"/>
-                  <path d="M621 565 Q661 568 719 579"/>
-                  <path d="M777 624 C781 637 789 646 786 660"/>
-                  <g stroke-width="4">
-                    <path d="M369 567 L433 518"/>
-                    <path d="M372 590 L447 533"/>
-                    <path d="M391 615 L460 561"/>
-                    <path d="M500 554 L550 510"/>
-                    <path d="M513 596 L586 514"/>
-                    <path d="M537 620 L608 535"/>
-                    <path d="M570 627 L620 572"/>
-                  </g>
-                </g>
-                  <g class="cv-contact-sketch" fill="none" stroke="#e52520" stroke-width="11" stroke-linecap="round" stroke-linejoin="round">
-                    <path d="M420 439 C395 414 393 343 381 299 Q365 251 363 213 C382 251 424 326 458 389"/>
-                    <path d="M389 329 Q409 339 417 313"/>
-                    <path d="M638 442 C697 397 757 331 795 251 C775 310 765 402 738 449 L704 491 Q665 490 644 463 Q639 453 638 442 Z"/>
-                    <path d="M725 361 Q724 388 754 385"/>
-                    <path d="M453 648 C443 662 443 685 461 692 C487 705 508 681 490 664 Q485 658 475 660"/>
-                    <path d="M718 675 C705 690 718 718 735 722 Q758 719 752 686"/>
-                    <path d="M730 715 C704 743 741 774 755 754 Q765 741 742 729"/>
-                    <path d="M741 765 Q751 772 753 789 M731 787 L746 872 L759 870 L751 788 Z M717 811 L774 807 L777 820 L720 824 Z" stroke-width="10"/>
-                  </g>
-                <g class="cv-contact-eraser">
-                  <g transform="rotate(31)">
-                    <rect x="-20" y="-47" width="40" height="47" rx="7" fill="#ffb2a7" stroke="#942f35" stroke-width="3"/>
-                    <path d="M-18 -20 H18" stroke="#942f35" stroke-width="4"/>
-                  </g>
-                </g>
-                <g class="cv-contact-pen">
-                  <g transform="rotate(39)">
-                    <path d="M0 0 L-8 -20 H8 Z" fill="#d92d27"/>
-                    <rect x="-9" y="-105" width="18" height="87" rx="6" fill="#21211f" stroke="#fff" stroke-opacity=".45" stroke-width="2"/>
-                    <path d="M-8 -82 H8 M-8 -32 H8" stroke="#e52520" stroke-width="5"/>
-                    <path d="M-3 -73 V-44" stroke="#fff" stroke-opacity=".4" stroke-width="2" stroke-linecap="round"/>
-                  </g>
-                </g>
-              </svg>
-              <button class="cv-contact-emoji" type="button" aria-label="Make the emoji laugh">
-                <span aria-hidden="true">👽</span>
-              </button>
-              <button class="cv-contact-motion" type="button" aria-label="Pause portrait animation" aria-pressed="false" hidden>
-                <svg width="18" height="18" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
-                  <path class="cv-contact-pause-icon" d="M5 4h3v12H5zm7 0h3v12h-3z"/>
-                  <path class="cv-contact-play-icon" d="m6 3 11 7-11 7z"/>
-                </svg>
-              </button>
+              <img src="./assets/tomas-gurcinas-portrait.jpeg" width="804" height="960" alt="Black-and-white portrait of Tomas Gurcinas" loading="lazy" decoding="async" srcset="./assets/tomas-gurcinas-portrait-preview-480.webp 480w, ./assets/tomas-gurcinas-portrait-preview-800.webp 800w, ./assets/tomas-gurcinas-portrait.jpeg 804w" sizes="(max-width: 450px) 108px, (max-width: 600px) 24vw, 144px">
               <figcaption>
                 <strong>Tomas Gurcinas</strong>
                 <address>

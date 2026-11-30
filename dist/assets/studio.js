@@ -1,9 +1,10 @@
 (() => {
   const motion = matchMedia('(prefers-reduced-motion: no-preference)');
+  const staticMotion = document.documentElement.hasAttribute('data-static-motion');
   const header = document.querySelector('.masthead');
   const standardNav = header?.querySelector('nav');
 
-  if (header && 'IntersectionObserver' in window) {
+  if (!staticMotion && header && 'IntersectionObserver' in window) {
     const marker = document.createElement('span');
     marker.setAttribute('aria-hidden', 'true');
     marker.style.cssText = 'position:absolute;top:100px;width:1px;height:1px;pointer-events:none';
@@ -72,7 +73,7 @@
     filters.hidden = false;
 
     function filter(category, animate = false) {
-      const moving = animate && motion.matches;
+      const moving = animate && !staticMotion && motion.matches;
       const positions = new Map();
       if (moving) {
         for (const card of cards) {
@@ -110,7 +111,7 @@
     });
   }
 
-  if ('IntersectionObserver' in window) {
+  if (!staticMotion && 'IntersectionObserver' in window) {
     const reveals = new IntersectionObserver(entries => {
       for (const entry of entries) {
         if (!entry.isIntersecting) continue;
@@ -120,26 +121,6 @@
     }, { threshold: .04 });
     for (const element of document.querySelectorAll('.project-grid article, .portfolio-board, .drawing-grid > li, .project-render-stack figure, .sections section > h2, .sections .reading, .cv-heading')) {
       reveals.observe(element);
-    }
-
-    const hero = document.querySelector('.studio-home .intro');
-    if (hero) {
-      const art = hero.querySelector('.hero-slides');
-      let frame;
-      function paintDepth() {
-        frame = undefined;
-        const y = motion.matches ? Math.min(20, Math.max(0, scrollY) * .04) : 0;
-        art.style.transform = y ? `translateY(${y}px)` : '';
-      }
-      function scheduleDepth() {
-        if (frame === undefined) frame = requestAnimationFrame(paintDepth);
-      }
-      new IntersectionObserver(([entry]) => {
-        if (entry.isIntersecting) addEventListener('scroll', scheduleDepth, { passive: true });
-        else removeEventListener('scroll', scheduleDepth);
-        scheduleDepth();
-      }).observe(hero);
-      motion.addEventListener('change', scheduleDepth);
     }
   }
 })();

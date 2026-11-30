@@ -4,19 +4,10 @@
 
   const slides = [...gallery.querySelectorAll('.hero-slide')];
   const controls = gallery.querySelector('.hero-slide-controls');
-  const playback = controls.querySelector('[data-slide-action="playback"]');
-  const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
-  const interval = 5500;
-
   let current = 0;
   let requested = 0;
-  let timer;
-  let inView = false;
-  let playing = !reducedMotion.matches;
-  let hovering = false;
 
-  function prepare(index) {
-    const slide = slides[index];
+  function prepare(slide) {
     if (slide.dataset.src) {
       slide.srcset = slide.dataset.srcset;
       slide.src = slide.dataset.src;
@@ -26,28 +17,16 @@
     return slide.decode();
   }
 
-  function updateTimer() {
-    clearTimeout(timer);
-    if (playing && inView && !hovering && !document.hidden) {
-      prepare((current + 1) % slides.length).catch(() => {});
-      timer = setTimeout(() => show(current + 1), interval);
-    }
-  }
+  controls.addEventListener('click', async event => {
+    const action = event.target.closest('button')?.dataset.slideAction;
+    const step = { previous: -1, next: 1 }[action];
+    if (!step) return;
 
-  function setPlaying(value) {
-    playing = value;
-    playback.textContent = playing ? 'Pause' : 'Play';
-    updateTimer();
-  }
-
-  async function show(index) {
-    clearTimeout(timer);
-    const target = (index + slides.length) % slides.length;
     const request = ++requested;
+    const target = (current + step + slides.length) % slides.length;
     try {
-      await prepare(target);
+      await prepare(slides[target]);
     } catch {
-      if (request === requested) setPlaying(false);
       return;
     }
     if (request !== requested) return;
@@ -57,39 +36,7 @@
     current = target;
     slides[current].classList.add('is-active');
     slides[current].removeAttribute('aria-hidden');
-    updateTimer();
-  }
-
-  controls.addEventListener('click', event => {
-    const action = event.target.closest('button')?.dataset.slideAction;
-    if (action === 'playback') {
-      setPlaying(!playing);
-    } else if (action) {
-      setPlaying(false);
-      show(current + (action === 'next' ? 1 : -1));
-    }
   });
 
-  gallery.addEventListener('pointerenter', event => {
-    if (event.pointerType !== 'mouse') return;
-    hovering = true;
-    updateTimer();
-  });
-  gallery.addEventListener('pointerleave', () => {
-    hovering = false;
-    updateTimer();
-  });
-  document.addEventListener('visibilitychange', updateTimer);
-  reducedMotion.addEventListener('change', event => setPlaying(!event.matches));
-
-  if ('IntersectionObserver' in window) {
-    new IntersectionObserver(([entry]) => {
-      inView = entry.isIntersecting;
-      updateTimer();
-    }).observe(gallery);
-  } else {
-    inView = true;
-  }
   controls.hidden = false;
-  setPlaying(playing);
 })();
