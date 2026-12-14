@@ -1,0 +1,31 @@
+.archive {padding-bottom:clamp(3rem,8vw,8rem)}
+.archive .intro {border:none;padding:clamp(3rem,6vw,6rem) 0 2rem;max-width:none}
+.archive small,.archive figcaption span {font:500 .82rem/1.5 var(--studio-mono,monospace);color:var(--accent);letter-spacing:.035em}
+.archive .intro h1 {font-size:clamp(2.35rem,6.4vw,6.2rem);line-height:1.03;letter-spacing:-.055em;margin:.3em 0;scroll-margin-top:6rem;overflow-wrap:anywhere}
+.archive .intro .lead {font-size:clamp(1.2rem,2vw,1.65rem);line-height:1.35;max-width:52ch}
+.story,.tiles {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:2rem}
+.story {border-top:1px solid var(--rule);margin:1.5rem 0 1rem}
+.story p,.tiles p {line-height:1.6;max-width:64ch}
+.archive .intro a,.end a,.picker a {display:inline-block;color:var(--accent);padding:.7rem 0;margin-right:1em;text-underline-offset:.25em}
+.tiles a {text-decoration:none;border-top:1px solid var(--rule);padding-top:1rem}
+.tiles img {width:100%;aspect-ratio:1.75;object-fit:cover;display:block;margin-bottom:1rem}
+.tiles h2 {font-size:clamp(1.55rem,2.6vw,2.6rem);letter-spacing:-.045em;line-height:1.12;margin:.4em 0}
+.tiles p {margin-top:.5rem}
+.tiles a:hover h2 {color:var(--accent)}
+.tiles a:first-child {grid-column:1/-1}
+.tiles a:first-child img {aspect-ratio:2.5;object-position:50% 57%}
+.picker,.end {display:flex;align-items:center;justify-content:space-between;gap:.75rem;background:var(--paper);border-top:1px solid var(--rule);padding:.55rem 0}
+.picker {position:sticky;top:var(--masthead-height);z-index:3;border-bottom:1px solid var(--rule)}
+.picker select {font:inherit;color:inherit;background:var(--paper);min-width:0;width:min(35rem,75%);height:44px;border:1px solid #999;padding:0 .6rem}
+.picker a {white-space:nowrap;margin:0}
+.archive .portfolio-board {scroll-margin-top:9rem;padding-top:1.25rem}
+.archive figcaption {padding:.85rem 0 2rem;line-height:1.55}
+.archive summary {cursor:pointer;padding:.65rem 0;color:var(--accent);text-decoration:underline}
+.archive details p {max-width:68ch;white-space:pre-line;overflow-wrap:anywhere}
+@media(max-width:700px){
+.story,.tiles{grid-template-columns:1fr;gap:.75rem}
+.story p{margin:.65rem 0 0}
+.tiles a:first-child img{aspect-ratio:1.6}
+.picker a,.end a{font-size:.86rem}
+.picker select{font-size:1rem}
+}
