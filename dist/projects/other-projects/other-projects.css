@@ -137,3 +137,26 @@ dialog.board-viewer {
     to { transform: scale(1); opacity: 1; }
   }
 }
+
+.slide-set { max-width:68rem; margin:auto; min-width:0; }
+.portfolio-entry:has(.slide-set) { scroll-margin-top:5rem; min-width:0; }
+.slide-nav {
+  display:grid; grid-template-columns: 1fr 1.35fr; gap:.5rem;
+  position:sticky; top:var(--masthead-height,68px); z-index:3;
+  background:var(--paper,#fff); padding:.55rem 0;
+}
+.slide-nav select {
+  min-width:0; width:100%; min-height:44px; font:inherit; font-size:1rem;
+  background:var(--paper,#fff); color:inherit; border:1px solid var(--rule);
+  padding:.45rem; cursor:pointer;
+}
+.slide-set figure { scroll-margin-top:9rem; }
+.slide-set figcaption { padding:1rem 0 2rem; font-size:1rem; line-height:1.55; }
+.slide-set figcaption span { font-weight:600; }
+.slide-set summary { cursor:pointer; color:#765c43; padding:.5rem 0; text-decoration:underline; }
+.slide-set details p { max-width:68ch; margin:0 0 1em; white-space:pre-line; overflow-wrap:anywhere; }
+.slide-set + .project-summary { border-top:1px solid var(--rule); }
+@media(max-width:42rem){
+  .slide-nav { grid-template-columns:1fr; gap:.2rem; }
+  .slide-set figure { scroll-margin-top:11.5rem; }
+}

@@ -18,6 +18,7 @@ if (typeof boardViewer.showModal === 'function') {
     summaryHeading = entry.querySelector('.project-summary h2');
     summaryButton.hidden = !summaryHeading;
     title.textContent = summaryHeading?.textContent ?? entry.getAttribute('aria-label');
+    if (link.dataset.page) title.textContent += " · " + link.dataset.page;
     image.alt = link.querySelector('img').alt;
     image.src = link.href;
     zoom.reset();
@@ -47,4 +48,34 @@ if (typeof boardViewer.showModal === 'function') {
     else return;
     event.preventDefault();
   });
+}
+
+for (const group of document.querySelectorAll('.slide-set')) {
+  const projects = group.querySelector('[data-project-picker]');
+  const slides = group.querySelector('[data-slide-picker]');
+  projects.addEventListener('change', () => {
+    const target = document.getElementById(projects.value);
+    projects.value = group.closest('section').id;
+    target.scrollIntoView();
+    target.querySelector('select').focus({preventScroll:true});
+  });
+  slides.addEventListener('change', () => {
+    document.getElementById(slides.value).scrollIntoView();
+  });
+  const figures = [...group.querySelectorAll('figure')];
+  const bar = group.querySelector('.slide-nav');
+  let scheduled = false;
+  function updateSelection() {
+    scheduled = false;
+    const rect = group.getBoundingClientRect();
+    if (rect.top > innerHeight || rect.bottom < 0) return;
+    const marker = bar.getBoundingClientRect().bottom + 48;
+    const current = figures.find(figure => figure.getBoundingClientRect().bottom > marker);
+    if (current && slides.value !== current.id) slides.value = current.id;
+  }
+  window.addEventListener('scroll', () => {
+    if (!scheduled) requestAnimationFrame(updateSelection);
+    scheduled = true;
+  }, {passive:true});
+  updateSelection();
 }
